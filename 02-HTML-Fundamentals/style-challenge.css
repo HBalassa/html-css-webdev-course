@@ -1,0 +1,161 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.4;
+}
+
+.product-article {
+  border: 5px solid black;
+
+  width: 810px;
+  margin: 50px auto;
+
+  position: relative;
+}
+
+.sale-tag {
+  background-color: red;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+  padding: 5px 12px;
+  letter-spacing: 3px;
+  font-size: 14px;
+
+  position: absolute;
+  top: -18px;
+  left: -35px;
+}
+
+.product-name {
+  text-align: center;
+  text-transform: uppercase;
+  background-color: #f7f7f7;
+  padding: 15px 0;
+}
+
+.container-left,
+.container-middle,
+.container-right {
+  float: left;
+
+  width: 240px;
+}
+
+.container-left,
+.container-middle {
+  margin-right: 40px;
+}
+
+.price {
+  font-size: 25px;
+
+  float: left;
+}
+
+.shipping-type {
+  text-transform: uppercase;
+  color: #777777;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 20px;
+  margin-top: 8px;
+
+  float: right;
+}
+
+.product-text {
+  margin-bottom: 10px;
+
+  clear: both;
+}
+
+.more-info:link,
+.more-info:visited {
+  color: black;
+}
+
+.more-info:hover,
+.more-info:active {
+  text-decoration: none;
+}
+
+.color-container {
+  display: block;
+  margin-top: 20px;
+
+  line-height: 0;
+}
+
+.color-box {
+  display: inline-block;
+
+  width: 25px;
+  height: 25px;
+
+  margin-right: 10px;
+}
+
+.color-box:nth-child(1) {
+  background-color: black;
+}
+
+.color-box:nth-child(2) {
+  background-color: blue;
+}
+
+.color-box:nth-child(3) {
+  background-color: red;
+}
+
+.color-box:nth-child(4) {
+  background-color: yellow;
+}
+
+.color-box:nth-child(5) {
+  background-color: green;
+}
+
+.color-box:nth-child(6) {
+  background-color: brown;
+}
+
+.product-details-title {
+  text-transform: uppercase;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 20px 0 10px 0;
+}
+
+.product-details-list {
+  list-style: square;
+  margin-left: 20px;
+}
+
+.product-details-list-element {
+  margin-bottom: 10px;
+}
+
+.add-cart {
+  font-size: 20px;
+  text-transform: uppercase;
+  background-color: black;
+  color: white;
+  border: none;
+  border-top: 5px solid black;
+  cursor: pointer;
+
+  width: 100%;
+  padding: 15px 0;
+}
+
+.add-cart:hover {
+  color: black;
+  background-color: white;
+}
